@@ -1,1 +1,7 @@
-# simple-wechat-bot
+# botwx
+
+Minimal TypeScript CLI.
+
+```bash
+npm run hello
+```

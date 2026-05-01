@@ -1,0 +1,36 @@
+{
+  "name": "botwx",
+  "version": "1.0.0",
+  "description": "",
+  "type": "module",
+  "bin": {
+    "botwx": "./src/cli.ts"
+  },
+  "scripts": {
+    "dev": "node src/cli.ts",
+    "hello": "node src/cli.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/shaokunW/simple-wechat-bot.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "bugs": {
+    "url": "https://github.com/shaokunW/simple-wechat-bot/issues"
+  },
+  "homepage": "https://github.com/shaokunW/simple-wechat-bot#readme",
+  "dependencies": {
+    "chalk": "^5.6.2",
+    "commander": "^14.0.3"
+  },
+  "devDependencies": {
+    "@types/node": "^25.6.0",
+    "typescript": "^6.0.3"
+  }
+}
