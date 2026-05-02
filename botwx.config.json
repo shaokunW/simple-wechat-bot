@@ -1,0 +1,10 @@
+{
+  "wechat": {
+    "baseUrl": "https://ilinkai.weixin.qq.com",
+    "cdnBaseUrl": "https://novac2c.cdn.weixin.qq.com/c2c",
+    "token": "扫码登录后拿到的bot_token",
+    "channelVersion": "2.1.7",
+    "useVideoForVoice": true,
+    "voiceVideoTitle": "语音"
+  }
+}
